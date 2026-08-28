@@ -1,0 +1,6 @@
+{
+  "name": "FitTakip",
+  "description": "Günlük kalori ihtiyacı hesaplama, BMI takibi, su takibi, kilo grafiği ve öğün kayıtları içeren modern Türkçe kalori ve kilo takip uygulaması.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
